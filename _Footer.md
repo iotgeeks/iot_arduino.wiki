@@ -1,1 +1,1 @@
-_source: Getting started with Arduino, 2nd Edition _
+_source: Getting started with Arduino, 2nd Edition_
